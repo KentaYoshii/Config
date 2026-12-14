@@ -1,0 +1,2 @@
+# Skip macOS app data when rg/fd search from $HOME (anchored: only ~/Library)
+/Library/
